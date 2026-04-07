@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">MendelUp</string>
+    <string name="failed_to_load_pets">Failed to load pets</string>
+    <string name="no_internet_connection">No internet connection</string>
+    <string name="back">Back</string>
+    <string name="list_of_pets">List of pets</string>
+    <string name="failed_to_load_pet">Failed to load pet</string>
+    <string name="detail">Detail</string>
+    <string name="delete_pet">Delete pet</string>
+    <string name="failed_to_load_image">Failed to load image</string>
+    <string name="no_image_available">No image available</string>
+    <string name="title_activity_splash_screen">SplashScreenActivity</string>
+    <string name="this_is_the_intro_screen_of_the_app">This is the intro screen of the app</string>
+    <string name="run_the_app">Run the app</string>
+    <string name="notification_channel_id_test" translatable="false">test_channel</string>
+    <string name="notification_channel_name_test">test channel</string>
+    <string name="password_is_not_valid">Password is not valid.</string>
+    <string name="email_is_not_valid">Email is not valid.</string>
+    <string name="login_failed">Login failed</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="sign_in">Sign in</string>
+    <string name="exception">Exception</string>
+
+    <!-- Menu Screen -->
+    <string name="menu_title">Menu</string>
+    <string name="choose_facility">Choose facility</string>
+    <string name="select_facility">Select Facility</string>
+    <string name="menu_for_date">Menu for: %1$s</string>
+    <string name="no_menu_available">No menu available.</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="unknown_meal">Unknown Meal</string>
+    <string name="other_category">Other</string>
+    <string name="price_label">Price: %1$d Kč</string>
+    <string name="price_general">%1$d Kč</string>
+    <string name="price_not_available">Price not available</string>
+    <string name="add_to_plan">Add to plan</string>
+    <string name="remove_from_plan">Remove</string>
+    <string name="allergens">Allergens: %1$s</string>
+    <string name="no_allergens">No allergens</string>
+
+    <!-- Menu Categories (keys match API English names) -->
+    <string name="category_soups">Soups</string>
+    <string name="category_main_dishes">Main dishes</string>
+    <string name="category_desserts">Desserts</string>
+    <string name="category_salads">Salads</string>
+    <string name="category_side_dishes">Side dishes</string>
+    <string name="category_drinks">Drinks</string>
+    <string name="category_starters">Starters</string>
+    <string name="category_specials">Specials</string>
+
+    <!-- Meal Detail Screen -->
+    <string name="meal_category">Category</string>
+    <string name="meal_availability">Availability</string>
+    <string name="meal_available">Available</string>
+    <string name="meal_not_available">Not available</string>
+    <string name="meal_prices">Prices</string>
+    <string name="price_type_student">Student</string>
+    <string name="price_type_external">External</string>
+    <string name="price_type_teacher">Teacher</string>
+    <string name="meal_allergens_title">Allergens</string>
+    <string name="meal_allergens_info">Numbers refer to allergen categories according to EU regulation.</string>
+
+    <!-- Navigation -->
+    <string name="nav_menu">Menu</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_meal_plan">Meal plan</string>
+    <string name="nav_informations">News</string>
+
+    <!-- Placeholder screens -->
+    <string name="meal_plan_coming_soon">Meal plan coming soon</string>
+    <string name="unknown_news_title">News</string>
+    <string name="info">Info</string>
+    <string name="title_activity_maps">MapsActivity</string>
+
+    <!-- Warnings -->
+    <string name="warnings_title">Warnings</string>
+    <string name="unknown_warning_title">Warning</string>
+    <string name="warning_detail_title">Warning detail</string>
+    <string name="no_warnings">No active warnings</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Welcome to MendelUp!</string>
+    <string name="welcome_subtitle">Your companion for university dining</string>
+    <string name="welcome_feature_menu_title">Daily Menu</string>
+    <string name="welcome_feature_menu_desc">Browse daily menus from all university canteens with prices and allergen info</string>
+    <string name="welcome_feature_plan_title">Meal Planning</string>
+    <string name="welcome_feature_plan_desc">Plan your meals ahead and never miss your favorite dishes</string>
+    <string name="welcome_feature_map_title">Find Canteens</string>
+    <string name="welcome_feature_map_desc">Locate all dining facilities on an interactive map</string>
+    <string name="welcome_feature_notes_title">Smart Notes</string>
+    <string name="welcome_feature_notes_desc">Take notes with OCR - snap a photo and convert handwritten text</string>
+    <string name="welcome_get_started">Get Started</string>
+</resources>

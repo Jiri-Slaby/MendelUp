@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Kruhové pozadí - hráškově zelená -->
+    <path
+        android:fillColor="#DCEDC8"
+        android:pathData="M24,24m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0"/>
+    
+    <!-- Obrys kruhu -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9CCC65"
+        android:strokeWidth="2"
+        android:pathData="M24,24m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0"/>
+    
+    <!-- Vidlička -->
+    <path
+        android:fillColor="#558B2F"
+        android:pathData="M18,12v4c0,1.1 0.9,2 2,2h0.5v14c0,0.55 0.45,1 1,1h1c0.55,0 1,-0.45 1,-1V18H24c1.1,0 2,-0.9 2,-2v-4h-1.5v4h-1v-4h-1.5v4h-1v-4H18z"/>
+    
+    <!-- Nůž -->
+    <path
+        android:fillColor="#558B2F"
+        android:pathData="M29.5,12c-1.38,0 -2.5,1.12 -2.5,2.5V22c0,1.1 0.9,2 2,2h0.5v8c0,0.55 0.45,1 1,1h1c0.55,0 1,-0.45 1,-1V12h-3z"/>
+    
+</vector>

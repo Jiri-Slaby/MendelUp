@@ -1,0 +1,154 @@
+{
+  "items": [
+    {
+      "id": 39,
+      "name": "Výdejna X",
+      "nameEn": "Canteen X",
+      "description": "Výdejna obědů v areálu univerzity (budova X).",
+      "address": "Zemědělská 1665/1, 613 00 Brno",
+      "contact": {
+        "phone": "+420 545 132 150",
+        "email": "skm.menza.x@mendelu.cz",
+        "website": "https://skm.mendelu.cz/stravovani/prehled-vydejen/27708-vydejna-v-budove-x"
+      },
+      "openingHours": {
+        "monday": "11:00–14:00",
+        "tuesday": "11:00–14:00",
+        "wednesday": "11:00–14:00",
+        "thursday": "11:00–14:00",
+        "friday": "11:00–13:30",
+        "saturday": "zavřeno",
+        "sunday": "zavřeno"
+      },
+      "location": {
+        "lat": 49.210400,
+        "lon": 16.614898
+      }
+    },
+    {
+      "id": 40,
+      "name": "Výdejna O - Zaměstnanecká",
+      "nameEn": "Canteen O - Staff Canteen",
+      "description": "Výdejna s obsluhou určená pro zaměstnance a hosty (budova O).",
+      "address": "Zemědělská 1665/1, 613 00 Brno",
+      "contact": {
+        "phone": "+420 545 132 150",
+        "email": "skm.menza.o@mendelu.cz",
+        "website": "https://skm.mendelu.cz/stravovani/prehled-vydejen/27709-zamestnanecka-jidelna-o"
+      },
+      "openingHours": {
+        "monday": "11:30–13:30",
+        "tuesday": "11:30–13:30",
+        "wednesday": "11:30–13:30",
+        "thursday": "11:30–13:30",
+        "friday": "11:30–13:30",
+        "saturday": "zavřeno",
+        "sunday": "zavřeno"
+      },
+      "location": {
+        "lat": 49.210753,
+        "lon": 16.615143
+      }
+    },
+    {
+      "id": 43,
+      "name": "Menza JAK",
+      "nameEn": "Canteen JAK",
+      "description": "Hlavní menza v areálu kolejí Jana Amose Komenského.",
+      "address": "Kohoutova 1550/11, 613 00 Brno",
+      "contact": {
+        "phone": "+420 545 128 340",
+        "email": "skm.menza.jak@mendelu.cz",
+        "website": "https://skm.mendelu.cz/stravovani/prehled-vydejen/27707-menza-j-a-komenskeho"
+      },
+      "openingHours": {
+        "monday": "11:00–14:00",
+        "tuesday": "11:00–14:00",
+        "wednesday": "11:00–14:00",
+        "thursday": "11:00–14:00",
+        "friday": "11:00–13:30",
+        "saturday": "zavřeno",
+        "sunday": "zavřeno"
+      },
+      "location": {
+        "lat": 49.215242,
+        "lon": 16.631276
+      }
+    },
+    {
+      "id": 44,
+      "name": "Výdejna KA - Kolej Akademie",
+      "nameEn": "Canteen KA - Academy Dormitory",
+      "description": "Výdejna umístěná v přízemí koleje Akademie.",
+      "address": "Tř. Generála Píky 2005/7, 613 00 Brno",
+      "contact": {
+        "phone": "+420 545 136 250",
+        "email": "skm.menza.ka@mendelu.cz",
+        "website": "https://skm.mendelu.cz/stravovani/prehled-vydejen/27710-vydejna-akademie"
+      },
+      "openingHours": {
+        "monday": "11:00–14:00",
+        "tuesday": "11:00–14:00",
+        "wednesday": "11:00–14:00",
+        "thursday": "11:00–14:00",
+        "friday": "11:00–13:00",
+        "saturday": "zavřeno",
+        "sunday": "zavřeno"
+      },
+      "location": {
+        "lat": 49.218000,
+        "lon": 16.614573
+      }
+    },
+    {
+      "id": 45,
+      "name": "Výdejna TAK - Kolej J. Taufera",
+      "nameEn": "Canteen TAK - J. Taufer Dormitory",
+      "description": "Výdejna v areálu kolejí Josefa Taufera.",
+      "address": "Jana Babáka 1861/3, 616 00 Brno",
+      "contact": {
+        "phone": "+420 541 422 056",
+        "email": "skm.menza.tak@mendelu.cz",
+        "website": "https://skm.mendelu.cz/stravovani/prehled-vydejen/27711-vydejna-tauferovy-koleje"
+      },
+      "openingHours": {
+        "monday": "11:00–14:00",
+        "tuesday": "11:00–14:00",
+        "wednesday": "11:00–14:00",
+        "thursday": "11:00–14:00",
+        "friday": "11:00–13:00",
+        "saturday": "zavřeno",
+        "sunday": "zavřeno"
+      },
+      "location": {
+        "lat": 49.214863,
+        "lon": 16.588704
+      }
+    },
+    {
+      "id": 41,
+      "name": "Pizzerie",
+      "nameEn": "Pizzeria",
+      "description": "Pizzerie v areálu kolejí JAK s nabídkou pizzy a minutek.",
+      "address": "Kohoutova 1550/11, 613 00 Brno",
+      "contact": {
+        "phone": "+420 545 128 340",
+        "email": "pizzerie.jak@mendelu.cz",
+        "website": "https://skm.mendelu.cz/stravovani/prehled-vydejen/27712-pizzerie"
+      },
+      "openingHours": {
+        "monday": "11:00–20:30",
+        "tuesday": "11:00–20:30",
+        "wednesday": "11:00–20:30",
+        "thursday": "11:00–20:30",
+        "friday": "11:00–19:30",
+        "saturday": "zavřeno",
+        "sunday": "zavřeno"
+      },
+      "location": {
+        "lat": 49.215544,
+        "lon": 16.629949
+      }
+    }
+  ]
+}

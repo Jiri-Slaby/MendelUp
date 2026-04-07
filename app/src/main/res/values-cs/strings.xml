@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MendelUp</string>
+    <string name="failed_to_load_pets">Nepodařilo se načíst mazlíčky</string>
+    <string name="no_internet_connection">Žádné připojení k internetu</string>
+    <string name="back">Zpět</string>
+    <string name="list_of_pets">Seznam mazlíčků</string>
+    <string name="failed_to_load_pet">Nepodařilo se načíst mazlíčka</string>
+    <string name="detail">Detail</string>
+    <string name="delete_pet">Smazat mazlíčka</string>
+    <string name="failed_to_load_image">Nepodařilo se načíst obrázek</string>
+    <string name="no_image_available">Obrázek není k dispozici</string>
+    <string name="title_activity_splash_screen">Úvodní obrazovka</string>
+    <string name="this_is_the_intro_screen_of_the_app">Toto je úvodní obrazovka aplikace</string>
+    <string name="run_the_app">Spustit aplikaci</string>
+    <string name="notification_channel_name_test">testovací kanál</string>
+    <string name="password_is_not_valid">Heslo není platné.</string>
+    <string name="email_is_not_valid">E-mail není platný.</string>
+    <string name="login_failed">Přihlášení se nezdařilo</string>
+    <string name="something_went_wrong">Něco se pokazilo</string>
+    <string name="password">Heslo</string>
+    <string name="email">E-mail</string>
+    <string name="sign_in">Přihlásit se</string>
+    <string name="exception">Výjimka</string>
+
+    <!-- Menu Screen -->
+    <string name="menu_title">Jídelníček</string>
+    <string name="choose_facility">Vyberte zařízení</string>
+    <string name="select_facility">Vybrat zařízení</string>
+    <string name="menu_for_date">Menu pro: %1$s</string>
+    <string name="no_menu_available">Menu není k dispozici.</string>
+    <string name="unknown_error">Neznámá chyba</string>
+    <string name="unknown_meal">Neznámé jídlo</string>
+    <string name="other_category">Ostatní</string>
+    <string name="price_label">Cena: %1$d Kč</string>
+    <string name="price_general">%1$d Kč</string>
+    <string name="price_not_available">Cena není k dispozici</string>
+    <string name="add_to_plan">Přidat do plánu</string>
+    <string name="remove_from_plan">Odebrat</string>
+    <string name="allergens">Alergeny: %1$s</string>
+    <string name="no_allergens">Bez alergenů</string>
+
+    <!-- Menu Categories (keys match API English names) -->
+    <string name="category_soups">Polévky</string>
+    <string name="category_main_dishes">Hlavní jídla</string>
+    <string name="category_desserts">Dezerty</string>
+    <string name="category_salads">Saláty</string>
+    <string name="category_side_dishes">Přílohy</string>
+    <string name="category_drinks">Nápoje</string>
+    <string name="category_starters">Předkrmy</string>
+    <string name="category_specials">Speciály</string>
+
+    <!-- Meal Detail Screen -->
+    <string name="meal_category">Kategorie</string>
+    <string name="meal_availability">Dostupnost</string>
+    <string name="meal_available">Dostupné</string>
+    <string name="meal_not_available">Nedostupné</string>
+    <string name="meal_prices">Ceny</string>
+    <string name="price_type_student">Student</string>
+    <string name="price_type_external">Externí</string>
+    <string name="price_type_teacher">Zaměstnanec</string>
+    <string name="meal_allergens_title">Alergeny</string>
+    <string name="meal_allergens_info">Čísla odkazují na kategorie alergenů podle nařízení EU.</string>
+
+    <!-- Navigation -->
+    <string name="nav_menu">Jídelníček</string>
+    <string name="nav_notes">Poznámky</string>
+    <string name="nav_map">Mapa</string>
+    <string name="nav_meal_plan">Plán jídel</string>
+    <string name="nav_informations">Novinky</string>
+    
+    <!-- Placeholder screens -->
+    <string name="meal_plan_coming_soon">Plán jídel již brzy</string>
+    <string name="unknown_news_title">Novinka</string>
+    <string name="info">Info</string>
+
+    <!-- Warnings -->
+    <string name="warnings_title">Varování</string>
+    <string name="unknown_warning_title">Varování</string>
+    <string name="warning_detail_title">Detail varování</string>
+    <string name="no_warnings">Žádná aktivní varování</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Vítejte v MendelUp!</string>
+    <string name="welcome_subtitle">Váš pomocník pro univerzitní stravování</string>
+    <string name="welcome_feature_menu_title">Denní menu</string>
+    <string name="welcome_feature_menu_desc">Prohlížejte denní nabídku ze všech menz s cenami a informacemi o alergenech</string>
+    <string name="welcome_feature_plan_title">Plánování jídel</string>
+    <string name="welcome_feature_plan_desc">Plánujte si jídla dopředu a nikdy nezmeškejte své oblíbené pokrmy</string>
+    <string name="welcome_feature_map_title">Najít menzy</string>
+    <string name="welcome_feature_map_desc">Najděte všechna stravovací zařízení na interaktivní mapě</string>
+    <string name="welcome_feature_notes_title">Chytré poznámky</string>
+    <string name="welcome_feature_notes_desc">Pořizujte poznámky s OCR - vyfoťte a převeďte ručně psaný text</string>
+    <string name="welcome_get_started">Začít</string>
+</resources>
